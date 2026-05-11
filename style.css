@@ -1,0 +1,202 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background: #dcdcdc;
+  min-height: 100vh;
+  padding: 30px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.popup{
+  width: 100%;
+  max-width: 650px;
+
+  background: white;
+  border-radius: 14px;
+
+  padding: 20px;
+  position: relative;
+}
+
+.close{
+  position: absolute;
+  top: 12px;
+  right: 15px;
+
+  font-size: 22px;
+  cursor: pointer;
+  color: #e03a4e;
+}
+
+.white{
+  color: white;
+}
+
+.title{
+  color: #e03a4e;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.cards{
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card{
+  flex: 1;
+  border-radius: 16px;
+
+  padding: 15px;
+  min-height: 180px;
+
+  position: relative;
+  overflow: hidden;
+
+  color: white;
+}
+
+.pink{
+  background: #ff7b73;
+}
+
+.yellow{
+  background: #f2ce47;
+}
+
+.green{
+  background: #9ec34c;
+}
+
+.card h3{
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.card p{
+  font-size: 12px;
+}
+
+.card img{
+  width: 100px;
+
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
+
+.content{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+form{
+  width: 100%;
+  max-width: 260px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+textarea{
+  border: 1px solid #ddd;
+  border-radius: 20px;
+
+  padding: 12px 15px;
+
+  outline: none;
+  font-size: 14px;
+}
+
+textarea{
+  height: 90px;
+  resize: none;
+  border-radius: 14px;
+}
+
+button{
+  width: 90px;
+  height: 35px;
+
+  border: none;
+  border-radius: 20px;
+
+  background: #9ec34c;
+  color: white;
+
+  cursor: pointer;
+}
+
+.girl img{
+  width: 250px;
+}
+
+.thanks{
+  width: 100%;
+  max-width: 390px;
+  background: #e63b63;
+  border-radius: 14px;
+  padding: 30px 20px;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.thanks img{
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.thanks h2{
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.thanks p{
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media(max-width: 900px){
+
+  .content{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  form{
+    max-width: 100%;
+  }
+
+  .girl img{
+    width: 220px;
+  }
+}
+
+@media(max-width: 700px){
+
+  .cards{
+    flex-direction: column;
+  }
+
+  .title{
+    font-size: 24px;
+  }
+
+  .thanks h2{
+    font-size: 28px;
+  }
+}
